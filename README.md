@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**ireneloading/ireneloading** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Projects by Irene</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+<i>A collection of things I've built, explored and learned.</i>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Hello, I'm Irene!
+
+I'm a curious person who enjoys figuring out how things work and seeing what I can create along the way.
+
+The little pixel art illustrations you'll find throughout my projects are also made by me (another hobby of mine!)
+
+---
+
+<h3><img src="assets/whimsical_book.png" width="35" align="middle"> &nbsp; INDEPENDENT PROJECTS</h3>
+
+- **[Python Error Helper](https://github.com/projectsbyirene/python-error-helper)** — Making Python errors less intimidating for beginners.
+
+<!-- Add The Great Library and Velora Bridal & Events once public. -->
+
+---
+
+<h3><img src="assets/lightbulb.png" width="35" align="middle"> &nbsp; LEARNING PROJECTS</h3>
+
+- **[Coffee Sales Dashboard](https://github.com/projectsbyirene/coffeee-dashboard)** — My first interactive Excel dashboard.
+
+<!-- Add Academic Projects when ready. -->
