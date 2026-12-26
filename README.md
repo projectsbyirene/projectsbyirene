@@ -5,7 +5,7 @@
 <i>A collection of things I've built, explored and learned.</i>
 </p>
 
-### Hello, I'm Irene!
+### Hi, I'm Irene!
 
 I'm a curious person who enjoys figuring out how things work and seeing what I can create along the way.
 
