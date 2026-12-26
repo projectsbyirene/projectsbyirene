@@ -23,7 +23,7 @@ The little pixel art illustrations you'll find throughout my projects are also m
 
 ---
 
-<h3><img src="assets/lightbulb.png" width="35" align="middle"> &nbsp; LEARNING PROJECTS</h3>
+<h3><img src="assets/Lightbulb.png" width="35" align="middle"> &nbsp; LEARNING PROJECTS</h3>
 
 - **[Coffee Sales Dashboard](https://github.com/projectsbyirene/coffeee-dashboard)** — My first interactive Excel dashboard.
 
