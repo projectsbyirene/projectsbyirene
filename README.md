@@ -17,7 +17,9 @@ The little pixel art illustrations you'll find throughout my projects are also m
 
 - **[Python Error Helper](https://github.com/projectsbyirene/python-error-helper)** — Making Python errors less intimidating for beginners.
 
-<!-- Add The Great Library and Velora Bridal & Events once public. -->
+- **[The Great Library](https://github.com/projectsbyirene/the-great-library)** — An interactive Excel dashboard exploring publishing trends, book lengths and ratings.
+
+- **[Velora Bridal & Events](https://github.com/projectsbyirene/velora-bridal-and-events)** — A fictional business simulation exploring bookkeeping through Excel and AI-generated scenarios.
 
 ---
 
